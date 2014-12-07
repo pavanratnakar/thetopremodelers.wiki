@@ -1,4 +1,4 @@
-## # Tile & Stone
+## Tile & Stone
 
 http://www.thetopremodelers.com/dallas_texas/tile_and_Stone/ceramic_and_porcelain_installing/contractors/
 

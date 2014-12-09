@@ -53,6 +53,18 @@ http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/vinyl_or_lino
 http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/laminate_wood_or_stone_flooring_repairing/contractors/
 
 ## Heating & Cooling
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/central_ac_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/central_ac_service_or_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/heat_pump_installation_or_replacement/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/heat_pump_repairing_or_service/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/indoor_air_quality_testing/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/outdoor_mist_cooling_system_installing/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/outdoor_mist_cooling_system_service_or_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/refrigeration_system_installation_or_replacement/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/refrigeration_system_repairing_or_service/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/heavy_duty_commercial_air_conditioning/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/window_ac_unit_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/window_ac_unit_service_or_relocation/contractors/
 
 ## Fences
 

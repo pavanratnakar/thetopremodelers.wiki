@@ -67,7 +67,27 @@ http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/window_ac_unit_
 http://www.thetopremodelers.com/dallas_texas/heating_and_cooling/window_ac_unit_service_or_relocation/contractors/
 
 ## Fences
+http://www.thetopremodelers.com/dallas_texas/fences/vinyl_or_pvc_fence_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/wood_fence_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/wrought_iron_fence_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/chain_link_fence_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/vinyl_or_pvc_fence_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/wood_fence_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/fences/wrought_iron_fence_repairing/contractors/
 
 ## Painting & Staining
+http://www.thetopremodelers.com/dallas_texas/painting_and_staining/exterior_home_paint_or_stain/contractors/
+http://www.thetopremodelers.com/dallas_texas/painting_and_staining/interior_home_paint_or_stain/contractors/
+http://www.thetopremodelers.com/dallas_texas/painting_and_staining/specialty_texture_painting/contractors/
 
 ## Roofing Contractors
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/asphalt_shingle_roofing_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/asphalt_shingle_roofing_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/ply_roof_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/metal_roofing_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/natural_slate_roofing_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/natural_slate_roofing_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/roofing_installation_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/traditional_tile_roofing_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/wood_shake_composite_roofing_install_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/roofing_contractors/wood_shake_composite_roofing_repair/contractors/

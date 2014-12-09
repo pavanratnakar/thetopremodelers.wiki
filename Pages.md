@@ -17,3 +17,10 @@ http://www.thetopremodelers.com/dallas_texas/landscape/demolition/contractors/
 http://www.thetopremodelers.com/dallas_texas/cleaning_and_maid_service/interior_home_and_maid_service/contractors/
 http://www.thetopremodelers.com/dallas_texas/cleaning_and_maid_service/property_cleanup/contractors/
 http://www.thetopremodelers.com/dallas_texas/cleaning_and_maid_service/removal_of_junk_debris_or_building_materials/contractors/
+
+## Electrical
+
+http://www.thetopremodelers.com/dallas_texas/electrical/electrical_switches_outlets_and_fixtures_installing_or_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/commercial_electric/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/residential_electric/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/electrical_wiring_or_panel_upgrade/contractors/

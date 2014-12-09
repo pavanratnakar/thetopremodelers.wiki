@@ -29,3 +29,9 @@ http://www.thetopremodelers.com/dallas_texas/electrical/electrical_wiring_or_pan
 http://www.thetopremodelers.com/dallas_texas/plumbing/commercial_plumbing/contractors/
 http://www.thetopremodelers.com/dallas_texas/plumbing/drain_clearing/contractors/
 http://www.thetopremodelers.com/dallas_texas/plumbing/residential_plumbing/contractors/
+
+## Siding
+http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_metal_siding/contractors/
+http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_synthetic_stucco/contractors/
+http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_traditional_stucco/contractors/
+http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_vinyl_siding/contractors/

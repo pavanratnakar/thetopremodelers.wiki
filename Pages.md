@@ -35,3 +35,19 @@ http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_rep
 http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_synthetic_stucco/contractors/
 http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_traditional_stucco/contractors/
 http://www.thetopremodelers.com/dallas_texas/siding/installing_or_completely_replace_vinyl_siding/contractors/
+
+## Bathrooms
+http://www.thetopremodelers.com/dallas_texas/bathrooms/bathroom_renovation_and_half_bath_construction/contractors/
+
+## Flooring & Hardwood
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/carpet_installing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/carpet_repair_refasten_or_stretch/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/carpets_or_rugs_clean_at_home/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/carpets_or_rugs_clean_offsite/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/wood_flooring_installing_or_completely_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/wood_flooring_refinishing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/wood_flooring_repairing_or_replacing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/laminate_wood_or_stone_flooring_installing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/vinyl_or_linoleum_sheet_flooring_or_tiles_installing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/vinyl_or_linoleum_sheet_flooring_or_tiles_repairing/contractors/
+http://www.thetopremodelers.com/dallas_texas/flooring_and_hardwood/laminate_wood_or_stone_flooring_repairing/contractors/

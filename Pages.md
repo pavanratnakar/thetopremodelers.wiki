@@ -1,3 +1,15 @@
+## Architects & Engineers
+
+http://www.thetopremodelers.com/dallas_texas/architects_and_engineers/architect/contractors/
+http://www.thetopremodelers.com/dallas_texas/architects_and_engineers/landscape_architect/contractors/
+
+## Carpentry
+
+http://www.thetopremodelers.com/dallas_texas/carpentry/finish_carpentry/contractors/
+http://www.thetopremodelers.com/dallas_texas/carpentry/trim_and_molding/contractors/
+http://www.thetopremodelers.com/dallas_texas/carpentry/interior_and_exterior_trim_and_decorative_moldings/contractors/
+http://www.thetopremodelers.com/dallas_texas/carpentry/framing/contractors/
+
 ## Tile & Stone
 
 http://www.thetopremodelers.com/dallas_texas/tile_and_Stone/ceramic_and_porcelain_installing/contractors/

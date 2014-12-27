@@ -1,3 +1,10 @@
+## Cabinets & Countertops
+
+http://www.thetopremodelers.com/dallas_texas/cabinets_and_countertops/stone_granite_marble_quartz/contractors/
+http://www.thetopremodelers.com/dallas_texas/cabinets_and_countertops/tile_ceramic_porcelain_and_stone/contractors/
+http://www.thetopremodelers.com/dallas_texas/cabinets_and_countertops/cabinets_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/cabinets_and_countertops/installs_prebuilt_semicustom_or_custom_cabinets/contractors/
+
 ## Architects & Engineers
 
 http://www.thetopremodelers.com/dallas_texas/architects_and_engineers/architect/contractors/

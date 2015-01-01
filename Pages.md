@@ -1,3 +1,10 @@
+## Garages, Doors, Openers
+
+http://www.thetopremodelers.com/dallas_texas/garages_doors_openers/garage_door_install_or_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/garages_doors_openers/garage_door_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/garages_doors_openers/garage_door_opener_install_or_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/garages_doors_openers/garage_door_opener_repair_or_adjust/contractors/
+
 ## Decks & Porches
 
 http://www.thetopremodelers.com/dallas_texas/decks_and_porches/deck_or_porch_build_or_replace_woods/contractors/

@@ -1,3 +1,9 @@
+## Additions General
+
+http://www.thetopremodelers.com/dallas_texas/additions_general/garage_remodel/contractors/
+http://www.thetopremodelers.com/dallas_texas/additions_general/major_renovation_multiple_rooms/contractors/
+http://www.thetopremodelers.com/dallas_texas/additions_general/outdoor_kitchen_build/contractors/
+
 ## Remodels
 
 http://www.thetopremodelers.com/dallas_texas/remodels/basement_remodel/contractors/

@@ -65,6 +65,8 @@ http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/concrete_f
 http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/concrete_foundation_repair/contractors/
 http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/decorative_overlays_and_coloring_applied_to_existing_concrete/contractors/
 http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/plastic_channels_mounted_where_floor_meets_wall/contractors/
+http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/interlocking_pavers_for_driveways_and_floors_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/brick_and_stone_install/contractors/
 
 ## Cabinets & Countertops
 

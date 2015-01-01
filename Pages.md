@@ -1,13 +1,13 @@
 ## Drywall & Insulation
 
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Batt, Rolled or Reflective Insulation - Install/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Blown-In Insulation - Install/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Drywall - Install/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Drywall - Repair/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Plaster - Install/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Plaster - Repair/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Soundproofing/contractors/
-http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/Spray Foam Insulation - Install/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/batt_rolled_or_reflective_insulation_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/blown_in_insulation_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/drywall_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/drywall_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/plaster_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/plaster_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/soundproofing/contractors/
+http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/spray_foam_insulation_install/contractors/
 
 ## Kitchens
 

@@ -1,3 +1,7 @@
+## Kitchens
+
+http://www.thetopremodelers.com/dallas_texas/kitchens/kitchen_remodeling/contractors/
+
 ## Windows & Doors
 
 http://www.thetopremodelers.com/dallas_texas/windows_and_doors/doors_exterior_install_or_replace/contractors/

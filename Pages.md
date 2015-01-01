@@ -1,3 +1,10 @@
+## Swimming Pools, Spas & Saunas
+
+http://www.thetopremodelers.com/dallas_texas/swimming_pools_spas_and_saunas/hot_tub_or_spa_install_or_replace/contractors/
+http://www.thetopremodelers.com/dallas_texas/swimming_pools_spas_and_saunas/hot_tub_or_spa_repair_or_service/contractors/
+http://www.thetopremodelers.com/dallas_texas/swimming_pools_spas_and_saunas/swimming_pool_build_or_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/swimming_pools_spas_and_saunas/swimming_pool_repair_and_maintain/contractors/
+
 ## Drywall & Insulation
 
 http://www.thetopremodelers.com/dallas_texas/drywall_and_insulation/batt_rolled_or_reflective_insulation_install/contractors/

@@ -1,3 +1,8 @@
+## Remodels
+
+http://www.thetopremodelers.com/dallas_texas/remodels/basement_remodel/contractors/
+http://www.thetopremodelers.com/dallas_texas/remodels/major_renovation_multiple_rooms/contractors/
+
 ## Walls & Ceilings
 
 http://www.thetopremodelers.com/dallas_texas/walls_and_ceilings/acoustic_ceiling_tiles_install/contractors/

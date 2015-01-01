@@ -1,3 +1,9 @@
+## Decks & Porches
+
+http://www.thetopremodelers.com/dallas_texas/decks_and_porches/deck_or_porch_build_or_replace_woods/contractors/
+http://www.thetopremodelers.com/dallas_texas/decks_and_porches/deck_or_porch_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/decks_and_porches/deck_fence_patio_or_porch_clean_and_seal/contractors/
+
 ## Concrete, Brick & Stone
 
 http://www.thetopremodelers.com/dallas_texas/concrete_brick_and_stone/basement_drainage_channels_install/contractors/

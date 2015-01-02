@@ -1,3 +1,10 @@
+## Driveways, Patios, Walks & Steps
+
+http://www.thetopremodelers.com/dallas_texas/driveways_patios_walks_and_steps/brick_and_stone_driveways_and_floors_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/driveways_patios_walks_and_steps/brick_and_stone_flatwork_repair/contractors/
+http://www.thetopremodelers.com/dallas_texas/driveways_patios_walks_and_steps/brick_and_stone_patios_walks_and_steps_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/driveways_patios_walks_and_steps/gravel_or_loose_fill_paving_install/contractors/
+
 ## Additions General
 
 http://www.thetopremodelers.com/dallas_texas/additions_general/garage_remodel/contractors/

@@ -126,6 +126,9 @@ http://www.thetopremodelers.com/dallas_texas/electrical/electrical_switches_outl
 http://www.thetopremodelers.com/dallas_texas/electrical/commercial_electric/contractors/
 http://www.thetopremodelers.com/dallas_texas/electrical/residential_electric/contractors/
 http://www.thetopremodelers.com/dallas_texas/electrical/electrical_wiring_or_panel_upgrade/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/electric_vehicle_charging_station_installation/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/generator_install/contractors/
+http://www.thetopremodelers.com/dallas_texas/electrical/generator_repair/contractors/
 
 ## Plumbing
 http://www.thetopremodelers.com/dallas_texas/plumbing/commercial_plumbing/contractors/
